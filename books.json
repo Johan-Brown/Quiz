@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-08-27T10:16:15.631Z",
+  "books": [
+    {
+      "title": "Johan Brown Active Quiz Book Class 8 to 10 9e (3 of 4) Volume 4",
+      "slug": "johan-brown-active-quiz-book-class-8-to-10-9e-3-of-4-volume-4",
+      "file": "books/Johan Brown_Active Quiz Book - Class 8 to 10 - 9e (3 of 4) Volume 4.epub",
+      "format": "EPUB",
+      "status": "published",
+      "order": 1
+    },
+    {
+      "title": "Johan Brown Active Quiz Book Class 8 to 10 9e (4 of 4) Volume 4 (1)",
+      "slug": "johan-brown-active-quiz-book-class-8-to-10-9e-4-of-4-volume-4-1",
+      "file": "books/Johan Brown_Active Quiz Book - Class 8 to 10 - 9e (4 of 4) Volume 4 (1).epub",
+      "format": "EPUB",
+      "status": "published",
+      "order": 2
+    },
+    {
+      "title": "Johan Brown GK Quiz IAS Computer Science 2011",
+      "slug": "johan-brown-gk-quiz-ias-computer-science-2011",
+      "file": "books/Johan Brown_GK Quiz IAS - Computer Science 2011.epub",
+      "format": "EPUB",
+      "status": "published",
+      "order": 3
+    },
+    {
+      "title": "Johan Brown GK Quiz IAS1 Political Science",
+      "slug": "johan-brown-gk-quiz-ias1-political-science",
+      "file": "books/Johan Brown_GK Quiz IAS1 - Political Science.epub",
+      "format": "EPUB",
+      "status": "published",
+      "order": 4
+    },
+    {
+      "title": "JohanBrown GK Quiz Class 1 to 5 5e (2 of 4)",
+      "slug": "johanbrown-gk-quiz-class-1-to-5-5e-2-of-4",
+      "file": "books/JohanBrown_GK Quiz - Class 1 to 5 - 5e (2 of 4).epub",
+      "format": "EPUB",
+      "status": "published",
+      "order": 5
+    }
+  ]
+}

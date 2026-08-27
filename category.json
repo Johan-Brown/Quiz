@@ -1,0 +1,11 @@
+{
+  "type": "ebook-category",
+  "title": "Quiz",
+  "slug": "quiz",
+  "badge": "QUIZ BOOKS",
+  "icon": "❓",
+  "logo": "",
+  "description": "Interactive general knowledge, active learning, and competitive exam quiz storybooks.",
+  "status": "published",
+  "order": 5
+}
