@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Quiz — Interactive general knowledge, active learning, and competitive exam quiz storybooks.">
-  <meta name="theme-color" content="#0b4f43">
-  <title>Quiz — Active Learning Library</title>
+  <meta name="description" content="Quiz — Interactive trivia, knowledge challenges, and quiz books.">
+  <meta name="theme-color" content="#2e1065">
+  <title>Quiz — Knowledge & Trivia Library</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,14 +20,14 @@
 
     <div class="hero-content container">
       <div class="hero-copy">
-        <span class="eyebrow" id="categoryBadge">QUIZ BOOKS</span>
+        <span class="eyebrow" id="categoryBadge">QUIZ & KNOWLEDGE</span>
         <h1 id="categoryTitle">Quiz</h1>
-        <p id="categoryDescription">Interactive general knowledge, active learning, and competitive exam quiz storybooks.</p>
-        <p class="hero-note">Interactive quizzes and active learning books across computer science, political science, and general knowledge.</p>
+        <p id="categoryDescription">Interactive trivia, knowledge challenges, and quiz books.</p>
+        <p class="hero-note">Engaging quiz books for school subjects, general knowledge, and competitive exams.</p>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="heart heart-one">✨</div>
-        <div class="heart heart-two">🌟</div>
+        <div class="heart heart-two">❓</div>
         <div class="hero-circle">❓</div>
       </div>
     </div>
@@ -41,11 +41,23 @@
           <h2 id="libraryHeading">Explore the Books</h2>
           <p id="bookCount" class="book-count">Loading books…</p>
         </div>
-        <label class="search-box">
-          <span class="sr-only">Search books</span>
-          <span aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="Search books…" autocomplete="off">
-        </label>
+        <div class="controls-bar">
+          <label class="sort-box">
+            <span class="sort-label">Sort:</span>
+            <select id="sortSelect">
+              <option value="featured">Featured Order</option>
+              <option value="az">Alphabetical (A - Z)</option>
+              <option value="za">Alphabetical (Z - A)</option>
+              <option value="recent">Newest First</option>
+              <option value="oldest">Oldest First</option>
+            </select>
+          </label>
+          <label class="search-box">
+            <span class="sr-only">Search books</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search books…" autocomplete="off">
+          </label>
+        </div>
       </div>
 
       <div id="status" class="status" role="status" aria-live="polite">Loading the library…</div>
